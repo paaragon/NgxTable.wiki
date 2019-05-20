@@ -1,4 +1,5 @@
 - [Home](home)
+- [Config](Config)
 - Events
   - [Sort](Sort)
   - [Filter](Filter)
