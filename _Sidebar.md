@@ -1,3 +1,3 @@
 - [Home](home)
 - Events
-  - [Sort](/sort)
+  - [Sort](Event:-Sort)
