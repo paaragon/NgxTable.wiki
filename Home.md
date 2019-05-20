@@ -9,6 +9,7 @@ The events are the following:
 - [Create](Create)
 - [Edit](Edit)
 - [Delete](Delete)
+- [Pagination](Pagination)
 
 ## Instalation
 
