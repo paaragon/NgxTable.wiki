@@ -158,7 +158,7 @@ You can provide a config object to customize your table.
 
 ```typescript
 // Config interface
-export interface NgxTableConfig {
+interface NgxTableConfig {
     placeholders?: NgxTablePlaceholders;
     sort?: {
         enable?: boolean
