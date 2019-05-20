@@ -52,7 +52,7 @@ onSort(order: NgxTableOrder) {
 ```
 
 ```typescript
-export interface NgxTableOrder {
+interface NgxTableOrder {
     field: string;
     direction: 1 | -1;
 }
@@ -69,7 +69,7 @@ export interface NgxTableOrder {
 Emitted type
 
 ```typescript
-export interface NgxTableFilter {
+interface NgxTableFilter {
     [key: string]: { operator: NgxTableOperator, value: string };
 }
 ```
