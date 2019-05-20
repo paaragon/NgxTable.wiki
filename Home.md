@@ -10,3 +10,14 @@ The events are the following:
 - [Edit](Edit)
 - [Delete](Delete)
 
+## Instalation
+
+[WIP]
+
+## Dependencies
+
+[WIP]
+
+## Usage
+
+[WIP]
