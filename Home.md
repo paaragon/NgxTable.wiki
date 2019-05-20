@@ -39,9 +39,17 @@ const exampleData: any[] = [
 
 #### Sort
 
+```html
+<!-- your compo -->
 <ngx-table [data]="exampleData" (sort)="onSort($event)"></ngx-table>
+```
 
-Emitted type
+```typescript
+// your component.ts
+onSort(order: NgxTableOrder) {
+ // your logic
+}
+```
 
 ```typescript
 export interface NgxTableOrder {
@@ -54,7 +62,19 @@ export interface NgxTableOrder {
 
 #### Filter
 
+```html
+<ngx-table [data]="exampleData" (filter)="onFilter($event)"></ngx-table>
+```
 
+Emitted type
+
+```typescript
+export interface NgxTableFilter {
+    [key: string]: { operator: NgxTableOperator, value: string };
+}
+```
+
+[Complete documentation](filter)
 
 #### Create
 
