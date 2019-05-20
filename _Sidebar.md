@@ -6,3 +6,4 @@
   - [Create](Create)
   - [Edit](Edit)
   - [Delete](Delete)
+  - [Pagination](Pagination)
