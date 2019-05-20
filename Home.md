@@ -39,11 +39,22 @@ const exampleData: any[] = [
 
 #### Sort
 
-[WIP]
+<ngx-table [data]="exampleData" (sort)="onSort($event)"></ngx-table>
+
+Emitted type
+
+```typescript
+export interface NgxTableOrder {
+    field: string;
+    direction: 1 | -1;
+}
+```
+
+[Complete documentation](Sort)
 
 #### Filter
 
-[WIP]
+
 
 #### Create
 
