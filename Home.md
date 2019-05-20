@@ -40,14 +40,14 @@ const exampleData: any[] = [
 #### Sort
 
 ```html
-<!-- your compo -->
+<!-- your component.html -->
 <ngx-table [data]="exampleData" (sort)="onSort($event)"></ngx-table>
 ```
 
 ```typescript
 // your component.ts
 onSort(order: NgxTableOrder) {
- // your logic
+ // your sort logic
 }
 ```
 
@@ -63,10 +63,16 @@ interface NgxTableOrder {
 #### Filter
 
 ```html
+<!-- your component.html -->
 <ngx-table [data]="exampleData" (filter)="onFilter($event)"></ngx-table>
 ```
 
-Emitted type
+```typescript
+// your component.ts
+onSort(order: NgxTableFilter ) {
+ // your filter logic
+}
+```
 
 ```typescript
 interface NgxTableFilter {
@@ -78,15 +84,64 @@ interface NgxTableFilter {
 
 #### Create
 
-[WIP]
+```html
+<!-- your component.html -->
+<ngx-table [data]="exampleData" (create)="onCreate($event)"></ngx-table>
+```
+
+```typescript
+// your component.ts
+onSort(order: NgxTableNew) {
+ // your create logic
+}
+```
+
+```typescript
+interface NgxTableNew {
+    [key: string]: any;
+}
+```
+
+[Complete documentation](Create)
 
 #### Edit
 
-[WIP]
+```html
+<!-- your component.html -->
+<ngx-table [data]="exampleData" (edit)="onEdit($event)"></ngx-table>
+```
+
+```typescript
+// your component.ts
+onSort(order: NgxTableEdition) {
+ // your edition logic
+}
+```
+
+```typescript
+interface NgxTableEdition {
+    index: number;
+    row: any;
+}
+```
+
+[Complete documentation](Edit)
 
 #### Delete
 
-[WIP]
+```html
+<!-- your component.html -->
+<ngx-table [data]="exampleData" (delete)="onDelete($event)"></ngx-table>
+```
+
+```typescript
+// your component.ts
+onSort(index: number) {
+ // your delete logic
+}
+```
+
+[Complete documentation](Delete)
 
 #### Pagination
 
