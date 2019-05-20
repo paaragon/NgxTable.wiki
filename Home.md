@@ -195,3 +195,5 @@ interface NgxTableConfig {
     };
 }
 ```
+
+[Complete documentation](Config)
