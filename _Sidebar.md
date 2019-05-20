@@ -1,3 +1,7 @@
 - [Home](home)
 - Events
   - [Sort](Sort)
+  - [Filter](Filter)
+  - [Create](Create)
+  - [Edit](Edit)
+  - [Delete](Delete)
