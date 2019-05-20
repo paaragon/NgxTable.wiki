@@ -35,6 +35,32 @@ const exampleData: any[] = [
 <ngx-table [data]="exampleData"></ngx-table>
 ```
 
+### Events
+
+#### Sort
+
+[WIP]
+
+#### Filter
+
+[WIP]
+
+#### Create
+
+[WIP]
+
+#### Edit
+
+[WIP]
+
+#### Delete
+
+[WIP]
+
+#### Pagination
+
+[WIP]
+
 ## Config
 
 You can provide a config object to customize your table.
