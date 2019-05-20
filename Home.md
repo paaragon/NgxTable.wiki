@@ -4,8 +4,9 @@ This table handles different events that can be implemented by the developers th
 
 The events are the following:
 
-- Sort
-- Filter
-- Create
-- Edit
-- Delete
+- [Sort](Sort)
+- [Filter](Filter)
+- [Create](Create)
+- [Edit](Edit)
+- [Delete](Delete)
+
