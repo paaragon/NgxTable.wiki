@@ -22,3 +22,7 @@ The events are the following:
 ## Usage
 
 [WIP]
+
+## Config
+
+[WIP]
