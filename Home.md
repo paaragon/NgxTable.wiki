@@ -37,4 +37,49 @@ const exampleData: any[] = [
 
 ## Config
 
-[WIP]
+You can provide a config object to customize your table.
+
+```html
+<!-- your component.html -->
+<ngx-table [data]="exampleData" [config]="config"></ngx-table>
+```
+
+```typescript
+// Config interface
+export interface NgxTableConfig {
+    placeholders?: NgxTablePlaceholders;
+    sort?: {
+        enable?: boolean
+    };
+    filter?: {
+        enable: boolean,
+        debounceTime?: number,
+        validations?: {
+            [key: string]: {
+                regex: string,
+                errorMsg: string
+            }
+        },
+        lock?: string[],
+        operators?: NgxTableOperator[]
+    };
+    create?: {
+        enable: boolean,
+        validations?: {
+            [key: string]: {
+                regex: string,
+                errorMsg: string
+            }
+        },
+        lock?: string[]
+    };
+    delete?: {
+        enable: boolean
+    };
+    edit?: {
+        enable: boolean,
+        longContent?: number,
+        lock?: string[]
+    };
+}
+```
