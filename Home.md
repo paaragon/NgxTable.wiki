@@ -58,7 +58,7 @@ interface NgxTableOrder {
 }
 ```
 
-[Complete documentation](Sort)
+[Sort documentation](Sort)
 
 #### Filter
 
@@ -80,7 +80,7 @@ interface NgxTableFilter {
 }
 ```
 
-[Complete documentation](filter)
+[Filter documentation](filter)
 
 #### Create
 
@@ -102,7 +102,7 @@ interface NgxTableNew {
 }
 ```
 
-[Complete documentation](Create)
+[Create documentation](Create)
 
 #### Edit
 
@@ -125,7 +125,7 @@ interface NgxTableEdition {
 }
 ```
 
-[Complete documentation](Edit)
+[Edit documentation](Edit)
 
 #### Delete
 
@@ -141,7 +141,7 @@ onSort(index: number) {
 }
 ```
 
-[Complete documentation](Delete)
+[Delete documentation](Delete)
 
 #### Pagination
 
@@ -196,4 +196,4 @@ interface NgxTableConfig {
 }
 ```
 
-[Complete documentation](Config)
+[config documentation](Config)
