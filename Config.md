@@ -23,14 +23,14 @@ const config: NgxTableConfig = {
 | filter.lock               | null    | Array with field names that you want to lock in filtering |
 | filter.operators          | null    | Array with operators available on filter |
 | create.enable             | false   | Enable / disable creation functionality |
-| create.validations        | null    | |
-| create.lock               | null    | |
-| delete.enable             | false   | |
+| create.validations        | null    | Array with validations per field |
+| create.lock               | null    | Array with field names that you want to lock in creation |
+| delete.enable             | false   | Enable / disable delete functionality |
 | edit.enable               | false   | |
 | edit.longContent          | 20      | |
 | edit.lock                 | null    | |
 | edit.validations          | null    | |
-| paginator.enable          | false   | |
+| paginator.enable          | false   | Enable / disable pagination functionality |
 | paginator.elementsPerPage | 10      | |
 | paginator.visiblePages    | 5       | |
 
