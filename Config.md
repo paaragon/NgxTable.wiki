@@ -19,10 +19,10 @@ const config: NgxTableConfig = {
 | sort.enable               | false   | Enable / disable sort functionality |
 | filter.enable             | false   | Enable / disable filter functionality |
 | filter.debounceTime       | 200     | Waiting time between key press and fire filter event. |
-| filter.validations        | null    | array with validations per field. Only necesary the fields you want to validate. |
-| filter.lock               | null    | |
-| filter.operators          | null    | |
-| create.enable             | false   | |
+| filter.validations        | null    | Array with validations per field. Only necesary the fields you want to validate. |
+| filter.lock               | null    | Array with field names that you want to lock in filtering |
+| filter.operators          | null    | Array with operators available on filter |
+| create.enable             | false   | Enable / disable creation functionality |
 | create.validations        | null    | |
 | create.lock               | null    | |
 | delete.enable             | false   | |
