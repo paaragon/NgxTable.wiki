@@ -37,6 +37,7 @@ const config: NgxTableConfig = {
 
 ## Config interface
 
+```typescript
 interface NgxTableConfig {
     placeholders?: NgxTablePlaceholders;
     sort?: {
@@ -86,4 +87,4 @@ interface NgxTableConfig {
         visiblePages?: number
     };
 }
-
+```typescript
