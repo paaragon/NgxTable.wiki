@@ -87,4 +87,4 @@ interface NgxTableConfig {
         visiblePages?: number
     };
 }
-```typescript
+```
