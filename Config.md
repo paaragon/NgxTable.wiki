@@ -14,25 +14,25 @@ const config: NgxTableConfig = {
 
 ## Default config
 
-| property | default | description |
-| -------- | ------- | ----------- |
-| sort.enable | false | |
-| filter.enable | false | |
-| filter.debounceTime | 200 | |
-| filter.validations | null | |
-| filter.lock | null | |
-| filter.operators | null | |
-| create.enable | false | |
-| create.validations | null | |
-| create.lock | null | |
-| delete.enable | false | |
-| edit.enable | false | |
-| edit.longContent | 20 | |
-| edit.lock | null | |
-| edit.validations | null | |
-| paginator.enable | false | |
-| paginator.elementsPerPage | 10 | |
-| paginator.visiblePages | 5 | |
+| property                  | default | description |
+| ------------------------- | ------- | ----------- |
+| sort.enable               | false   | |
+| filter.enable             | false   | |
+| filter.debounceTime       | 200     | |
+| filter.validations        | null    | |
+| filter.lock               | null    | |
+| filter.operators          | null    | |
+| create.enable             | false   | |
+| create.validations        | null    | |
+| create.lock               | null    | |
+| delete.enable             | false   | |
+| edit.enable               | false   | |
+| edit.longContent          | 20      | |
+| edit.lock                 | null    | |
+| edit.validations          | null    | |
+| paginator.enable          | false   | |
+| paginator.elementsPerPage | 10      | |
+| paginator.visiblePages    | 5       | |
 
 
 ## Config interface
