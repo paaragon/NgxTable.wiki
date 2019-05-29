@@ -26,13 +26,13 @@ const config: NgxTableConfig = {
 | create.validations        | null    | Array with validations per field |
 | create.lock               | null    | Array with field names that you want to lock in creation |
 | delete.enable             | false   | Enable / disable delete functionality |
-| edit.enable               | false   | |
-| edit.longContent          | 20      | |
-| edit.lock                 | null    | |
-| edit.validations          | null    | |
+| edit.enable               | false   | Enable / disable edit functionality |
+| edit.longContent          | 20      | Size where edit input become a textarea |
+| edit.lock                 | null    | Array with field names that you want to lock in edition |
+| edit.validations          | null    | Array with validations per field |
 | paginator.enable          | false   | Enable / disable pagination functionality |
-| paginator.elementsPerPage | 10      | |
-| paginator.visiblePages    | 5       | |
+| paginator.elementsPerPage | 10      | Number of elements to show in a page|
+| paginator.visiblePages    | 5       | Number of pages visible in paginator |
 
 
 ## Config interface
