@@ -2,9 +2,20 @@ This component allows you to activate sort functionality. When it is active, use
 
 This event contains info about what header has been clicked and the direction to order.
 
+To enable sorting, you have to change the config variable `sort.enable` to `true`.
+
+```typescript
+config: NgxTableConfig = {
+    sort: {
+      enable: true
+    },
+    ...
+}
+```
+
 ```html
 <!-- your component.html -->
-<ngx-table [data]="exampleData" (sort)="onSort($event)"></ngx-table>
+<ngx-table [data]="exampleData" [config]="config" (sort)="onSort($event)"></ngx-table>
 ```
 
 ```typescript
