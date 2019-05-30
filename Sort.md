@@ -4,15 +4,6 @@ This event contains info about what header has been clicked and the direction to
 
 To enable sorting, you have to change the config variable `sort.enable` to `true`.
 
-```typescript
-config: NgxTableConfig = {
-    sort: {
-      enable: true
-    },
-    ...
-}
-```
-
 ```html
 <!-- your component.html -->
 <ngx-table [data]="exampleData" [config]="config" (sort)="onSort($event)"></ngx-table>
@@ -20,6 +11,16 @@ config: NgxTableConfig = {
 
 ```typescript
 // your component.ts
+
+config: NgxTableConfig = {
+    sort: {
+      enable: true
+    },
+    ...
+};
+
+...
+
 onSort(order: NgxTableOrder) {
  // your sort logic
 }
