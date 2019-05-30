@@ -138,7 +138,7 @@ interface NgxTableEdition {
 
 ```typescript
 // your component.ts
-onSort(index: number) {
+onDelete(delObj: NgxTableDelete) {
  // your delete logic
 }
 ```
