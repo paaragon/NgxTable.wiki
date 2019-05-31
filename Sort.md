@@ -25,3 +25,12 @@ onSort(order: NgxTableOrder) {
  // your sort logic
 }
 ```
+
+The `sort` event, pass as parameter the following interface
+
+```typescript
+interface NgxTableOrder {
+    field: string;
+    direction: 1 | -1;
+}
+```
